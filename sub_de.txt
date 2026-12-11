@@ -1,1 +1,0 @@
-vless://625b079b-68be-4b12-9fcc-17e6b467c261@89.169.39.73:443?encryption=none&flow=xtls-rprx-vision&fp=edge&pbk=KIA2cXP0NCnJ3EuwRI4pPENSWhf17D_GJFaRetPfkEM&security=reality&sid=eb2d4d05fe8ae476&sni=eh.vk.ru&spx=%2F&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Karlsruhe%20%28Nordweststadt%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
