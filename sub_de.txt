@@ -1,0 +1,1 @@
+vless://640943ce-18c9-4136-bc26-edd525292e1a@104.20.31.27:443?security=tls&type=ws&path=/vless&host=relieved-alexia-voice-google-7eb68f94.koyeb.app&packetEncoding=xudp&sni=relieved-alexia-voice-google-7eb68f94.koyeb.app&fp=chrome&encryption=none#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
