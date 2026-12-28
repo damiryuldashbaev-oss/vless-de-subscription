@@ -1,1 +1,2 @@
-vless://73cb2e66-0fe3-463d-96b5-ddc2ffbb7050@lay-prairie-corporation-lines.trycloudflare.com:443?path=%2FAXiiovrXQp&security=tls&type=ws#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+vless://4dbe2724-a511-45bc-828f-3f5d0b6e3600@48.102.39.196:443?security=tls&sni=app2.rooni.dev&alpn=h2&fp=firefox&type=grpc&serviceName=api.v2.EdgeTransport&mode=gun#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
+vless://4dbe2724-a511-45bc-828f-3f5d0b6e3600@48.102.39.196:443?type=grpc&security=tls&fp=firefox&sni=app2.rooni.dev&mode=gun&serviceName=api.v2.EdgeTransport#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
